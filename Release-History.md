@@ -2,8 +2,8 @@
 
 - _v2.0.3:_
 	- Made size prints SI-compatible (e.g. **kB**, **MB**, **GB**, etc.)
-	- Bug fixed when directory size was returning as 0 when some of symlinks were broken
-	- Added `--tree` command to `vizexdf` which allows you to print directory tree
+	- Bug fixed when directory size was returning as 0 when some of the symlinks were broken
+	- Added `--tree` (`-t` for short) command to `vizexdf` which allows you to print directory tree for selected levels of child directories
 	- Updated tools, files, viztree tests
 	- Small refactoring and typo corrections
 
