@@ -1,7 +1,7 @@
 # Release History
 
 - _v2.0.4:_
-        - Refactored `vizexdf` as a multi-threaded module which gave immense performance improvements on larger directory sizes
+        * Refactored `vizexdf` as a multi-threaded module which gave immense performance improvements on larger directory sizes
 
 - _v2.0.3:_
 	- Made size prints SI-compatible (e.g. **kB**, **MB**, **GB**, etc.)
