@@ -1,10 +1,13 @@
 # Release History
 
+- _v2.0.4:_
+        - Refactored `vizexdf` as a multi-threaded module which gave immense performance improvements on larger directory sizes
+
 - _v2.0.3:_
 	- Made size prints SI-compatible (e.g. **kB**, **MB**, **GB**, etc.)
 	- Bug fixed when directory size was returning as 0 when some of the symlinks were broken
 	- Added `--tree` (`-t` for short) command to `vizexdf` which allows you to print directory tree for selected levels of child directories
-	- Updated tools, files, viztree tests
+	- Updated tools, files, `viztree` tests
 	- Small refactoring and typo corrections
 
 - _v2.0.2:_
